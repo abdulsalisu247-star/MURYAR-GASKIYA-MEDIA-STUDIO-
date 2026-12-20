@@ -1,0 +1,6 @@
+{
+  "name": "Muryar Gaskiya JAMB Success",
+  "description": "Premium JAMB UTME CBT preparation platform with verified ₦2,000 registration, 180-question mock exams, subject practice banks, performance analytics, referrals, and secure admin verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
